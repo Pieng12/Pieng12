@@ -33,14 +33,6 @@ I also enjoy exploring the creative side of technology through **game developmen
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" width="40"/>
       <br>Flutter
     </td>
-    <td align="center" width="96">
-      <img src="https://vitejs.dev/logo.svg" width="40"/>
-      <br>Vite
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="40"/>
-      <br>Tailwind CSS
-    </td>
   </tr>
 </table>
 
