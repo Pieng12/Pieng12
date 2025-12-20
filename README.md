@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="150">
   <h1>Hi, I'm Jonathan Del Piero Manik 👋</h1>
-  <p><em>Web • Mobile • Game Development Enthusiast from Indonesia 🇮🇩</em></p>
+  <p><em>Web • Mobile • Game Development Enthusiast from Indonesia</em></p>
 </div>
 
 ---
