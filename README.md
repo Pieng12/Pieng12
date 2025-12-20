@@ -1,66 +1,89 @@
 <div align="center">
-  <h1>Hi there, I'm Jonathan Del Piero Manik 👋</h1>
-  <h3>A Passionate Web Developer from Indonesia</h3>
-  <img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="200">
+  <img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="150">
+  <h1>Hi, I'm Jonathan Del Piero Manik 👋</h1>
+  <p><em>Passionate Web & Mobile Developer from Indonesia 🇮🇩</em></p>
 </div>
 
 ---
 
 ### 👨‍💻 About Me
 
-I am a student at **Universitas Sumatera Utara** with a deep passion for **Web Development** and the **Semantic Web**. I am committed to continuously learning and applying new technologies to create innovative and efficient web solutions.
+I am a student at **Universitas Sumatera Utara** with a deep interest in **Web Development**, **Mobile App Development**, and the **Semantic Web**. I love building efficient solutions and exploring how technology can solve real-world problems.
 
-- **Major:** Information Technology
-- **Exploring:** Modern web frameworks and architectures.
-- **Goal:** To contribute to impactful projects and grow as a software developer.
+- 🎓 **Major:** Information Technology
+- 🔭 **Current Focus:** Building cross-platform apps and modern web architectures.
+- 🌱 **Learning:** Enhancing my skills in Cloud Integration and Scalable Backend systems.
+- 💬 **Ask me about:** Laravel, Flutter, or why the Semantic Web matters!
 
 ---
 
 ### 🛠️ My Tech Stack
 
-Here are some of the technologies I work with:
-
-**Programming Languages:**
-<p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="40" height="40"/>&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/>&nbsp;
-</p>
-
-**Frontend & Backend:**
-<p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" alt="Laravel" width="40" height="40"/>&nbsp;
-</p>
-
-**Database & Tools:**
-<p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>&nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/>&nbsp;
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="40" height="40" alt="Dart" />
+      <br>Dart
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter" />
+      <br>Flutter
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" height="40" alt="Firebase" />
+      <br>Firebase
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg" width="40" height="40" alt="Laravel" />
+      <br>Laravel
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JS" />
+      <br>JavaScript
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40" alt="PHP" />
+      <br>PHP
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" />
+      <br>Python
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" />
+      <br>MySQL
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" />
+      <br>Git
+    </td>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" />
+      <br>VS Code
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### 📊 My GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pieng12&show_icons=true&theme=tokyonight&rank_icon=github" alt="Jonathan's GitHub Stats" width="400"/>     
+  <img src="https://github-readme-stats.vercel.app/api?username=Pieng12&show_icons=true&theme=tokyonight&rank_icon=github" alt="Jonathan's Stats" width="400"/>     
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pieng12&layout=compact&theme=tokyonight" alt="Top Languages" height="195"/>
 </div>
 
 ---
 
-### 📫 How to Reach Me
+### 📫 Let's Connect!
 
-<p align="center">
-  <a href="jonathanmanikraja@gmail.com">
+<div align="center">
+  <a href="mailto:youremail@example.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  &nbsp;    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  &nbsp;
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-</p>
+</div>
