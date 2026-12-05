@@ -68,7 +68,7 @@ A lodging website where guests can check room availability, book a stay, and pay
 
 [View Penginapan Cahaya source ↗](https://github.com/Pieng12/Web-Penginapan-Cahaya-Pangururan)
 
-### 📋 eAudit · Offline-to-Online Auditing
+### eAudit · Offline-to-Online Auditing
 
 An audit workflow that lets users continue working offline and bring their work online when a connection is available again.
 
@@ -130,7 +130,7 @@ Each square is a day. [Open my GitHub profile to inspect individual dates ↗](h
 I’m interested in cross-platform apps, modern web architecture, and the Semantic Web. Away from app development, I prototype gameplay with Unreal Engine Blueprints and explore 3D animation and environment design in Unreal Engine and Blender. I’m currently learning cloud integration and advanced environment workflows.
 
 <details>
-<summary><strong>🧰 Tech stack</strong></summary>
+<summary><strong> Tech stack</strong></summary>
 
 **🌐 Web & data**  
 <img src="https://skillicons.dev/icons?i=js,laravel,python,mysql,firebase&amp;theme=dark" height="36" alt="JavaScript, Laravel, Python, MySQL, Firebase">
