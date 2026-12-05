@@ -1,64 +1,105 @@
+<img src="./profile-banner.png" width="100%" alt="">
+
 <div align="center">
-  <img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="110" alt="">
-  <h1>Hi, I'm Jonathan Del Piero Manik 👋</h1>
+  <h1>Jonathan Del Piero Manik</h1>
   <p><strong>Web &amp; Mobile Development · Game Development · 3D Animation</strong></p>
-  <p>Information Technology student at Universitas Sumatera Utara, Indonesia 🇮🇩</p>
+  <p>Information Technology student at Universitas Sumatera Utara, Indonesia</p>
   <p>
-    <a href="https://github.com/Pieng12?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-283448?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse my GitHub repositories"></a>
-    <a href="https://www.instagram.com/jonathanmanik_/"><img src="https://img.shields.io/badge/Instagram-%40jonathanmanik__-9B356A?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Connect with me on Instagram"></a>
+    <a href="#projects"><strong>Explore projects ↓</strong></a> ·
+    <a href="#about-me">About me</a> ·
+    <a href="https://www.instagram.com/jonathanmanik_/">Instagram ↗</a>
   </p>
 </div>
 
-## 👨‍💻 About Me
+## Projects
 
-I build web and cross-platform mobile apps and explore how the Semantic Web can make data easier to connect and discover. On the creative side, I prototype gameplay with Unreal Engine Blueprints and use Unreal Engine and Blender for 3D animation and environment design.
+### ResQMesh · Offline SOS Relay
 
-- **Currently learning** · Cloud integration and advanced 3D environment workflows
-- **Happy to talk about** · Laravel, Flutter, Unreal Engine Blueprints, and animation pipelines
+**Thesis prototype** · An Android app that relays SOS messages between nearby phones over Bluetooth Low Energy, even when the phones have no internet connection.
 
-## 🚀 Featured Projects
+<details>
+<summary><strong>Explore the mesh architecture</strong> · Flutter, Kotlin, BLE, SQLite</summary>
 
-### Servify
+```mermaid
+flowchart TD
+    Source["Android phone"] -->|SOS over BLE| Relay["Nearby phones"]
+    Relay -->|Relay over BLE| Gateway["Opt-in gateway"]
+    Gateway -->|Internet sync| Server["Server"]
+    Server -. ACK .-> Gateway
+    Gateway -. ACK over BLE .-> Relay
+```
 
-An on-demand services app with a Flutter mobile client and a Laravel API.  
-[Mobile app ↗](https://github.com/Pieng12/servify-mobile-flutter) · [Backend API ↗](https://github.com/Pieng12/servify-api)
+- **Packet design** · Compresses an SOS into a 17-byte BLE payload. A persistent relay queue keeps forwarding it until an acknowledgment is received, with deduplication and adaptive backoff.
+- **Android integration** · Native Kotlin handles BLE scanning and advertising. The app stores messages in SQLite and uses WorkManager for optional gateway sync.
+- **Research tools** · The built-in monitor records experiment trials, hop counts, and signal strength, with CSV and JSON export. Physical-device validation of background recovery is ongoing.
 
-### Pahlawan Indonesia Semantic
+[Research monitor](https://github.com/Pieng12/manet/blob/main/docs/research_monitor.md) · [Related Kotlin BLE library](https://github.com/Pieng12/Library-mesh)
 
-A web catalog of Indonesia’s national heroes built with Laravel and RDF.  
-[View repository ↗](https://github.com/Pieng12/Pahlawan-Indonesia-Semantic)
+</details>
 
-### Penginapan Cahaya Pangururan
+[View ResQMesh source ↗](https://github.com/Pieng12/manet)
 
-A website for Penginapan Cahaya Pangururan.  
-[View repository ↗](https://github.com/Pieng12/Web-Penginapan-Cahaya-Pangururan)
+### Penginapan Cahaya Pangururan · Online Reservations
 
-## 🛠️ Tech Stack
+A lodging website where guests can check room availability, book a stay, and pay online through Midtrans Snap.
 
-**Web & Backend**  
-![JavaScript](https://img.shields.io/badge/JavaScript-805200?style=flat-square&logo=javascript&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-B22B35?style=flat-square&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-285B83?style=flat-square&logo=python&logoColor=white)
+<details>
+<summary><strong>Explore the reservation and payment flows</strong> · Laravel, Blade, Midtrans Snap</summary>
 
-**Mobile**  
-![Flutter](https://img.shields.io/badge/Flutter-146388?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-155880?style=flat-square&logo=dart&logoColor=white)
+- **Room reservations** · Checks availability for the selected dates and creates a booking with a payment deadline.
+- **Payment gateway** · Generates a Midtrans Snap checkout token and handles payment notifications via webhook to update the booking and transaction status.
+- **Receptionist workflow** · Supports walk-in reservations and tracks direct payments or deposits alongside online bookings.
 
-**Database & Cloud**  
-![MySQL](https://img.shields.io/badge/MySQL-31586F?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-994300?style=flat-square&logo=firebase&logoColor=white)
+[Checkout code](https://github.com/Pieng12/Web-Penginapan-Cahaya-Pangururan/blob/main/app/Http/Controllers/PaymentController.php) · [Webhook handler](https://github.com/Pieng12/Web-Penginapan-Cahaya-Pangururan/blob/main/app/Http/Controllers/MidtransWebhookController.php)
 
-**Game Development & 3D**  
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-4B3F75?style=flat-square&logo=unrealengine&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-9B480D?style=flat-square&logo=blender&logoColor=white)
+</details>
 
-**Tools**  
-![Git](https://img.shields.io/badge/Git-A8392B?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-245C93?style=flat-square)
+[View Penginapan Cahaya source ↗](https://github.com/Pieng12/Web-Penginapan-Cahaya-Pangururan)
 
-## 📊 GitHub Stats
+### eAudit · Offline-to-Online Auditing
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Pieng12&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;card_width=467" width="360" alt="GitHub statistics for Pieng12">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=Pieng12&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" width="270" alt="Most used languages in repositories by Pieng12">
-</p>
+An audit workflow that lets users continue working offline and bring their work online when a connection is available again.
+
+### Pinjemin · Rental Marketplace
+
+A Laravel marketplace that takes a rental from checking availability through booking, payment review, handover, and return.
+
+<details>
+<summary><strong>Explore the booking and payment flows</strong> · Laravel, PHP, Blade</summary>
+
+- **Concurrent bookings** · MySQL feature tests cover simultaneous approvals to prevent double-booking the last available unit.
+- **Payment workflow** · Supports payment proof review, refunds, and owner payouts.
+- **Handover and return** · Records item condition during the rental lifecycle.
+
+[Booking concurrency tests](https://github.com/Pieng12/Pinjemin/blob/transaction/tests/Feature/BookingConcurrencyTest.php) · [Booking and payment routes](https://github.com/Pieng12/Pinjemin/blob/transaction/routes/web.php)
+
+</details>
+
+[View Pinjemin source ↗](https://github.com/Pieng12/Pinjemin)
+
+### Pahlawan Indonesia Semantic · Linked Data Catalog
+
+A searchable catalog of Indonesia’s national heroes, with data modeled in RDF.
+
+<details>
+<summary><strong>Explore the data model</strong> · Laravel, EasyRDF, RDF</summary>
+
+- **Structured data** · An RDF dataset captures facts about each hero. Laravel uses EasyRDF to run SPARQL queries.
+- **Search** · Visitors can look up heroes by name, category, or island of origin.
+
+[RDF dataset](https://github.com/Pieng12/Pahlawan-Indonesia-Semantic/blob/main/public/rdf/pin.rdf) · [SPARQL queries](https://github.com/Pieng12/Pahlawan-Indonesia-Semantic/blob/main/app/Http/Controllers/HeroController.php)
+
+</details>
+
+[View catalog source ↗](https://github.com/Pieng12/Pahlawan-Indonesia-Semantic)
+
+[Browse all repositories ↗](https://github.com/Pieng12?tab=repositories)
+
+## About me
+
+I’m interested in cross-platform apps, modern web architecture, and the Semantic Web. Away from app development, I prototype gameplay with Unreal Engine Blueprints and explore 3D animation and environment design in Unreal Engine and Blender. I’m currently learning cloud integration and advanced environment workflows.
+
+- **Web & data** · JavaScript, Laravel, Python, MySQL, Firebase
+- **Mobile** · Flutter, Dart, Kotlin
+- **Game development & 3D** · Unreal Engine Blueprints, Blender
+- **Tools** · Git, VS Code
