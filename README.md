@@ -15,7 +15,7 @@
 
 ## Projects
 
-### 📡 ResQMesh · Offline SOS Relay
+### ResQMesh · Offline SOS Relay
 
 **Thesis prototype** · An Android app that relays SOS messages between nearby phones over Bluetooth Low Energy, even when the phones have no internet connection.
 
@@ -51,7 +51,7 @@ Green nodes operate offline over Bluetooth. The blue nodes handle internet sync.
 
 [View ResQMesh source ↗](https://github.com/Pieng12/manet)
 
-### 🏨 Penginapan Cahaya Pangururan · Online Reservations
+### Penginapan Cahaya Pangururan · Online Reservations
 
 A lodging website where guests can check room availability, book a stay, and pay online through Midtrans Snap.
 
@@ -72,7 +72,7 @@ A lodging website where guests can check room availability, book a stay, and pay
 
 An audit workflow that lets users continue working offline and bring their work online when a connection is available again.
 
-### 📦 Pinjemin · Rental Marketplace
+### Pinjemin · Rental Marketplace
 
 A Laravel marketplace that takes a rental from checking availability through booking, payment review, handover, and return.
 
@@ -89,7 +89,7 @@ A Laravel marketplace that takes a rental from checking availability through boo
 
 [View Pinjemin source ↗](https://github.com/Pieng12/Pinjemin)
 
-### 🗂️ Pahlawan Indonesia Semantic · Linked Data Catalog
+### Pahlawan Indonesia Semantic · Linked Data Catalog
 
 A searchable catalog of Indonesia’s national heroes, with data modeled in RDF.
 
@@ -107,7 +107,7 @@ A searchable catalog of Indonesia’s national heroes, with data modeled in RDF.
 
 ## GitHub activity
 
-### 📅 Contribution calendar
+### Contribution calendar
 
 <p align="center">
   <a href="https://github.com/Pieng12"><img src="https://ghchart.rshah.org/2ea043/Pieng12" width="663" alt="Green heatmap of Pieng12’s daily GitHub contributions over the past year"></a>
@@ -115,7 +115,7 @@ A searchable catalog of Indonesia’s national heroes, with data modeled in RDF.
 
 Each square is a day. [Open my GitHub profile to inspect individual dates ↗](https://github.com/Pieng12).
 
-### 💻 Public repositories and languages
+### Public repositories and languages
 
 <p align="center">
   <a href="https://github.com/Pieng12?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Frepositories%3Fq%3Duser%3APieng12&amp;query=%24.total_count&amp;label=Repositories&amp;color=238636&amp;logo=github&amp;style=for-the-badge" alt="Public repository count for Pieng12. Click to browse repositories."></a>
